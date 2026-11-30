@@ -4,6 +4,10 @@
 
 SPECTRE is a two-dimensional, parallel, pseudo-spectral solver for incompressible turbulent channel flow. The streamwise direction is treated spectrally via FFTW, while the wall-normal direction uses second-order finite differences. Time integration follows a fractional-step (projection) method with an implicit treatment of viscous diffusion and explicit treatment of convection. Turbulence is modelled using Spectral Vanishing Viscosity (SVV) combined with a Chollet–Lesieur subgrid-scale viscosity.
 
+<img width="433" height="429" alt="Screenshot_1-12-2026_143_" src="https://github.com/user-attachments/assets/83dbec94-9b6a-4d5f-87e9-644b3a56d292" />
+
+*Velocity and Disturbance Profile at Re = 2000*
+
 ## Contributions
 
 | Name | Email | Contributions |
