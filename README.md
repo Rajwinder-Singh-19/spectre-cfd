@@ -6,7 +6,7 @@ SPECTRE is a two-dimensional, parallel, pseudo-spectral solver for incompressibl
 
 <img width="433" height="429" alt="Screenshot_1-12-2026_143_" src="https://github.com/user-attachments/assets/83dbec94-9b6a-4d5f-87e9-644b3a56d292" />
 
-*Velocity and Disturbance Profile at Re = 2000*
+*Velocity and Vorticity Profile at Re = 2000*
 
 ## Contributions
 
