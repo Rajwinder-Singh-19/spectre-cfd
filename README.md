@@ -16,6 +16,7 @@ SPECTRE is a two-dimensional, parallel, pseudo-spectral solver for incompressibl
 | Mohammad Tajwarul Islam | <tajwarulislam@gmail.com> | MPI parallelization: domain decomposition and neighbour ranks (`domain.f90`); halo exchange with derived datatypes, gather/scatter, and the mode-transpose (`MPI_Alltoallv`) mechanism (`comm.f90`); code optimization and refactoring, including pressure-matrix precompute and the elimination of per-mode rank-0 gather/scatter. |
 | Yuk Pooi Oscar Lui | <yukpooi@outlook.com> | Validation and testing: verification of the fractional-step scheme and dealiasing, conservation and divergence checks, and use of the diagnostics suite (`diagnostics.f90`) to assess energy, enstrophy, CFL and effective viscosity across parameter sweeps. |
 | Hang Yang | <352906648@qq.com> | Validation and documentation: validation against canonical channel-flow results, output and post-processing via the VTK writer (`vti_writer.f90`), and preparation of the README, configuration reference and usage documentation. |
+| Vinayak Kamboj | <vinni2575@gmail.com> | Initial sketch in Python for the Laminar Navier-Stokes solver. Selection and finalization of SVV kernels to be incorporated into the solver in Fortran. Validation of the final solver for laminar flow cases. |
 
 ---
 
